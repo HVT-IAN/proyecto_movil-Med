@@ -1,6 +1,6 @@
 # MEDs
 
-Aplicación Android nativa para recordar medicamentos, pensada para personas con TDAH. Incluye un modo acompañante vinculado mediante un código QR temporal y consulta de medicamentos con la API de CIMA/AEMPS. Versión 26.1.1.
+Aplicación Android nativa para recordar medicamentos, pensada para personas con TDAH. Incluye un modo acompañante vinculado mediante un código QR temporal y consulta de medicamentos con la API de CIMA/AEMPS. Versión VB26.1.2.
 
 **Equipo:** Ian Oscani Diaz Vazquez, Carlos Adrian Alarcon Valencia  
 **Universidad:** Universidad Politécnica de Chiapas  
@@ -8,7 +8,7 @@ Aplicación Android nativa para recordar medicamentos, pensada para personas con
 
 ## Ramas
 
-- `main`: versión estable de entrega (release 26.1.1).
+- `main`: versión estable de entrega (release VB26.1.2).
 - `develop`: desarrollo activo de la aplicación completa.
 - `feature/*`: ramas de trabajo. La consulta CIMA y la biometría se integraron desde `feature/consulta-cima-biometria`.
 
@@ -73,7 +73,14 @@ adb install -r app\build\outputs\apk\debug\app-debug.apk
 
 ## Release firmado
 
-La versión 26.1.1 usa `versionCode 4` y `versionName "26.1.1"`. El nombre sigue el esquema `AA.M.m` de la política de versionado: `26` por el año 2026, `1` por el cambio mayor y `1` por el cambio menor.
+La versión de entrega es `VB26.1.2`, con `versionCode 5`. El nombre sigue el esquema `VB AA.M.m`:
+
+- `VB`: versión beta del entregable académico. No implica funcionalidad incompleta; identifica el canal de distribución de la materia.
+- `26`: año 2026.
+- `1`: cambio mayor dentro del año.
+- `2`: corrección o entrega posterior dentro del mismo cambio mayor.
+
+El `versionCode` es siempre un entero creciente (`5`), independiente del nombre.
 
 ```powershell
 .\gradlew.bat :app:assembleRelease :app:bundleRelease
@@ -83,15 +90,23 @@ Artefactos generados:
 
 - `app\build\outputs\apk\release\app-release.apk`
 - `app\build\outputs\bundle\release\app-release.aab`
-- Copias listas para entregar: `dist\MEDs-release-26.1.1.apk` y `dist\MEDs-release-26.1.1.aab`
-- Release publicado: `https://github.com/HVT-IAN/proyecto_movil-Med/releases/tag/v26.1.1`
+- Copias listas para entregar: `MEDs-VB26.1.2.apk` y `MEDs-VB26.1.2.aab`
+- Release publicado: `https://github.com/HVT-IAN/proyecto_movil-Med/releases/tag/VB26.1.2`
 
 La firma usa `keystore\meds-release.jks` y `keystore.properties`. Ambos están ignorados por Git y no deben subirse. Hay que respaldarlos porque son necesarios para futuras actualizaciones.
 
-Para verificar la firma del APK:
+Datos de la firma de `VB26.1.2`:
+
+- Algoritmo: RSA-2048, certificado `SHA384withRSA`.
+- Huella SHA-256 del certificado: `AA:DC:99:36:99:5A:C5:F9:12:CD:AC:58:C7:DA:48:51:17:60:D0:5D:34:91:CE:23:AA:B3:7A:7D:62:8D:16:20`
+- SHA-256 del APK: `8A26C1AEDAF2DA780E0F58C4308CE490E7E2C58548565B3B8BD3A7E795D703CD`
+- SHA-256 del AAB: `49B2B8244F81D00C6B6788946B08A5583B8A00B2D4256CF69F1A1582101AE9A7`
+
+Para verificar la firma:
 
 ```powershell
-apksigner verify --print-certs dist\MEDs-release-26.1.1.apk
+apksigner verify --print-certs MEDs-VB26.1.2.apk
+jarsigner -verify MEDs-VB26.1.2.aab
 ```
 
 ## Pruebas locales con emuladores de Firebase
