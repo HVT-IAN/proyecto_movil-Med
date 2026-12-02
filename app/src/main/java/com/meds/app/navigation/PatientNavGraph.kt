@@ -177,7 +177,8 @@ fun PatientNavGraph(
             PatientCompanionScreen(
                 viewModel = companionViewModel,
                 patientName = account.name,
-                onBack = { navController.popBackStack() }
+                onBack = { navController.popBackStack() },
+                showBack = account.navBarStyle != PatientNavBarStyle.GRAPH_ICONS
             )
         }
 

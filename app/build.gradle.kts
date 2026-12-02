@@ -24,8 +24,8 @@ android {
         applicationId = "com.meds.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = 5
-        versionName = "VB26.1.2"
+        versionCode = 6
+        versionName = "VB26.1.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
