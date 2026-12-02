@@ -1,6 +1,6 @@
 # MEDs
 
-Aplicación Android nativa para recordar medicamentos, pensada para personas con TDAH. Incluye un modo acompañante vinculado mediante un código QR temporal y consulta de medicamentos con la API de CIMA/AEMPS. Versión VB26.1.2.
+Aplicación Android nativa para recordar medicamentos, pensada para personas con TDAH. Incluye un modo acompañante vinculado mediante un código QR temporal y consulta de medicamentos con la API de CIMA/AEMPS. Versión VB26.1.3.
 
 **Equipo:** Ian Oscani Diaz Vazquez, Carlos Adrian Alarcon Valencia  
 **Universidad:** Universidad Politécnica de Chiapas  
@@ -8,7 +8,7 @@ Aplicación Android nativa para recordar medicamentos, pensada para personas con
 
 ## Ramas
 
-- `main`: versión estable de entrega (release VB26.1.2).
+- `main`: versión estable de entrega (release VB26.1.3).
 - `develop`: desarrollo activo de la aplicación completa.
 - `feature/*`: ramas de trabajo. La consulta CIMA y la biometría se integraron desde `feature/consulta-cima-biometria`.
 
@@ -73,7 +73,7 @@ adb install -r app\build\outputs\apk\debug\app-debug.apk
 
 ## Release firmado
 
-La versión de entrega es `VB26.1.2`, con `versionCode 5`. El nombre sigue el esquema `VB AA.M.m`:
+La versión de entrega es `VB26.1.3`, con `versionCode 6`. El nombre sigue el esquema `VB AA.M.m`:
 
 - `VB`: versión beta del entregable académico. No implica funcionalidad incompleta; identifica el canal de distribución de la materia.
 - `26`: año 2026.
@@ -90,23 +90,23 @@ Artefactos generados:
 
 - `app\build\outputs\apk\release\app-release.apk`
 - `app\build\outputs\bundle\release\app-release.aab`
-- Copias listas para entregar: `MEDs-VB26.1.2.apk` y `MEDs-VB26.1.2.aab`
-- Release publicado: `https://github.com/HVT-IAN/proyecto_movil-Med/releases/tag/VB26.1.2`
+- Copias listas para entregar: `MEDs-VB26.1.3.apk` y `MEDs-VB26.1.3.aab`
+- Release publicado: `https://github.com/HVT-IAN/proyecto_movil-Med/releases/tag/VB26.1.3`
 
 La firma usa `keystore\meds-release.jks` y `keystore.properties`. Ambos están ignorados por Git y no deben subirse. Hay que respaldarlos porque son necesarios para futuras actualizaciones.
 
-Datos de la firma de `VB26.1.2`:
+Datos de la firma de `VB26.1.3`:
 
 - Algoritmo: RSA-2048, certificado `SHA384withRSA`.
 - Huella SHA-256 del certificado: `AA:DC:99:36:99:5A:C5:F9:12:CD:AC:58:C7:DA:48:51:17:60:D0:5D:34:91:CE:23:AA:B3:7A:7D:62:8D:16:20`
-- SHA-256 del APK: `8A26C1AEDAF2DA780E0F58C4308CE490E7E2C58548565B3B8BD3A7E795D703CD`
-- SHA-256 del AAB: `49B2B8244F81D00C6B6788946B08A5583B8A00B2D4256CF69F1A1582101AE9A7`
+- SHA-256 del APK: `4255F69818FD179E9AABCAFE8C1847059E33E62835AB423BA243B7BD50CBC25B`
+- SHA-256 del AAB: `BFCE043C33F52B8F284549F20C601DD2D57FDEDD8CD2975ACA4845A4EDDE0409`
 
 Para verificar la firma:
 
 ```powershell
-apksigner verify --print-certs MEDs-VB26.1.2.apk
-jarsigner -verify MEDs-VB26.1.2.aab
+apksigner verify --print-certs MEDs-VB26.1.3.apk
+jarsigner -verify MEDs-VB26.1.3.aab
 ```
 
 ## Pruebas locales con emuladores de Firebase
@@ -300,7 +300,7 @@ Las capturas de la verificación funcional están en `evidencias/`. Incluyen sel
 
 La guía funcional y técnica actualizada está en `docs/MEDs_Documentacion_Equipo_v26.1.1.pdf`. Incluye el recorrido completo de uso, la arquitectura MVVM, la API REST de CIMA con Retrofit, la biometría después del login, el release firmado, la matriz de cobertura de la rúbrica y un guion de demostración de 10 minutos.
 
-El manual técnico de la entrega final está en `docs/MEDs_Manual_Tecnico_VB26.1.2.pdf`. Sigue la estructura de 10 apartados de la plantilla institucional (control documental, alcance, arquitectura, tecnologías, datos, instalación, compilación y firma, seguridad, operación y anexos) y describe exactamente la versión `VB26.1.2`.
+El manual técnico de la entrega final está en `docs/MEDs_Manual_Tecnico_VB26.1.3.pdf`. Sigue la estructura de 10 apartados de la plantilla institucional (control documental, alcance, arquitectura, tecnologías, datos, instalación, compilación y firma, seguridad, operación y anexos) y describe exactamente la versión `VB26.1.3`.
 
 ## Validación
 
