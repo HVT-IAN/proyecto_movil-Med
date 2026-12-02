@@ -300,6 +300,8 @@ Las capturas de la verificación funcional están en `evidencias/`. Incluyen sel
 
 La guía funcional y técnica actualizada está en `docs/MEDs_Documentacion_Equipo_v26.1.1.pdf`. Incluye el recorrido completo de uso, la arquitectura MVVM, la API REST de CIMA con Retrofit, la biometría después del login, el release firmado, la matriz de cobertura de la rúbrica y un guion de demostración de 10 minutos.
 
+El manual técnico de la entrega final está en `docs/MEDs_Manual_Tecnico_VB26.1.2.pdf`. Sigue la estructura de 10 apartados de la plantilla institucional (control documental, alcance, arquitectura, tecnologías, datos, instalación, compilación y firma, seguridad, operación y anexos) y describe exactamente la versión `VB26.1.2`.
+
 ## Validación
 
 Para comprobar que no se introdujeron emojis en el código, la documentación ni los recursos:
