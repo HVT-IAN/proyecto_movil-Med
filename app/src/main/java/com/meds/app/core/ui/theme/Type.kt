@@ -43,32 +43,32 @@ val LemonMilk = FontFamily(
 
 val MedsTypography = Typography(
     displayLarge = TextStyle(
-        fontFamily = Manrope,
-        fontWeight = FontWeight.SemiBold,
+        fontFamily = LemonMilk,
+        fontWeight = FontWeight.Bold,
         fontSize = 40.sp,
-        lineHeight = 46.sp,
-        letterSpacing = (-0.6).sp
+        lineHeight = 48.sp,
+        letterSpacing = 0.sp
     ),
     displayMedium = TextStyle(
-        fontFamily = Manrope,
-        fontWeight = FontWeight.SemiBold,
+        fontFamily = LemonMilk,
+        fontWeight = FontWeight.Bold,
         fontSize = 34.sp,
         lineHeight = 40.sp,
-        letterSpacing = (-0.4).sp
+        letterSpacing = 0.sp
     ),
     displaySmall = TextStyle(
-        fontFamily = Manrope,
-        fontWeight = FontWeight.SemiBold,
+        fontFamily = LemonMilk,
+        fontWeight = FontWeight.Bold,
         fontSize = 28.sp,
         lineHeight = 34.sp,
-        letterSpacing = (-0.2).sp
+        letterSpacing = 0.sp
     ),
     headlineLarge = TextStyle(
-        fontFamily = Manrope,
-        fontWeight = FontWeight.SemiBold,
-        fontSize = 26.sp,
-        lineHeight = 32.sp,
-        letterSpacing = (-0.3).sp
+        fontFamily = LemonMilk,
+        fontWeight = FontWeight.Bold,
+        fontSize = 22.sp,
+        lineHeight = 28.sp,
+        letterSpacing = 0.sp
     ),
     headlineMedium = TextStyle(
         fontFamily = Manrope,

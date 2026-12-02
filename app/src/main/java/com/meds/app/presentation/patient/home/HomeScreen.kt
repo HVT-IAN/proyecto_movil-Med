@@ -132,7 +132,7 @@ fun HomeScreen(
             Spacer(Modifier.height(4.dp))
             Text(
                 text = displayName.ifBlank { "Hola" },
-                style = MaterialTheme.typography.headlineLarge,
+                style = MaterialTheme.typography.displaySmall,
                 color = MaterialTheme.colorScheme.onBackground
             )
             Spacer(Modifier.height(6.dp))

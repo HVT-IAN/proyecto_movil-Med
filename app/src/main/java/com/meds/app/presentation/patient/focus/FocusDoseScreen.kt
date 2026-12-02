@@ -125,7 +125,7 @@ fun FocusDoseScreen(
             Spacer(Modifier.height(10.dp))
             Text(
                 text = dose.medicationName.ifBlank { "Medicamento" },
-                style = MaterialTheme.typography.headlineLarge,
+                style = MaterialTheme.typography.headlineMedium,
                 color = MaterialTheme.colorScheme.onBackground,
                 textAlign = TextAlign.Center
             )
